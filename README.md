@@ -1,1 +1,1 @@
-# nvidia-CUDA-C-Studies-
+# nvidia-CUDA-C-Studies
